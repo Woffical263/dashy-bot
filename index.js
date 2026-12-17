@@ -1,5 +1,14 @@
-
 require("dotenv").config();
+
+const { monitoring } = require("sillydev/monitoring");
+
+monitoring.init({
+  service: "Dash",
+  environment: "production",
+  runtimeMetrics: true,
+  captureUnhandled: true
+});
+
 
 const fs = require("fs");
 const path = require("path");

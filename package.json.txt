@@ -1,0 +1,13 @@
+{
+  "name": "dash-link-preview-service",
+  "version": "1.0.0",
+  "description": "Automatic DashBlocks link previews for Discord",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.21.0",
+    "dotenv": "^16.4.7"
+  }
+}

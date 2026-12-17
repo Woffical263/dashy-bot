@@ -4,7 +4,6 @@ const { monitoring } = require("sillydev/monitoring");
 
 monitoring.init({
   service: "Dash",
-  environment: "production",
   runtimeMetrics: true,
   captureUnhandled: true
 });
